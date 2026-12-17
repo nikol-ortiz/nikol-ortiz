@@ -141,7 +141,7 @@
 <img src="https://img.shields.io/badge/Correo%20electr%C3%B3nico-Contactarme-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Contactarme por correo"/>
 </a>
 
-
+---
 <div align="center">
 
 ### 💜 Gracias por visitar mi perfil
