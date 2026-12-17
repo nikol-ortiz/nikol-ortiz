@@ -28,63 +28,72 @@
 
 ---
 
+
 ## 📂 Proyectos destacados
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🗓️ Habit Tracker System
-Aplicación de consola para registrar y gestionar hábitos diarios mediante Python y almacenamiento de datos.
-
+<h3 align="center">🗓️ Habit Tracker System</h3>
+<p>Aplicación de consola para registrar y gestionar hábitos diarios mediante Python y almacenamiento de datos.</p>
+<p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/JSON-8B5CF6?style=flat-square&logo=json&logoColor=white"/>
+</p>
 
-### 🛠️ Sistema Comunitario de Préstamo de Herramientas
-Proyecto para gestionar usuarios, herramientas y préstamos, utilizando organización modular y almacenamiento de información.
+</td>
+<td width="50%" valign="top">
 
+<h3 align="center">🛠️ Préstamo de Herramientas</h3>
+<p>Sistema comunitario para gestionar usuarios, herramientas y préstamos mediante una estructura modular.</p>
+<p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/JSON-8B5CF6?style=flat-square&logo=json&logoColor=white"/>
+</p>
 
-### 🎭 CultuVivo — Gestor de Eventos Culturales
-Sistema para gestionar eventos, reservas y aforos, desarrollado como proyecto de trabajo con metodología Scrum.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+<h3 align="center">🎭 CultuVivo</h3>
+<p>Gestor de eventos culturales para administrar reservas, aforos y reportes, trabajado con metodología Scrum.</p>
+<p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scrum-6D28D9?style=flat-square"/>
-<img src="https://img.shields.io/badge/Git-GitHub-C4B5FD?style=flat-square&logo=github&logoColor=white"/>
+</p>
 
-### 🍽️ Guía de Menús Gastronómicos
-Proyecto enfocado en el uso de Git y GitHub, manejo de ramas y organización de cambios mediante commits.
+</td>
+<td width="50%" valign="top">
 
+<h3 align="center">🍽️ Guía de Menús Gastronómicos</h3>
+<p>Proyecto enfocado en el control de versiones, manejo de ramas y organización de cambios con Git y GitHub.</p>
+<p align="center">
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
 
-### 🎮 Card Battle Arena — Videojuego de Cartas
-Videojuego desarrollado como proyecto final de módulo, utilizando JavaScript. Incluye lógica de combate, gestión de cartas, eventos y desarrollo de funcionalidades interactivas.
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
+<h3 align="center">🎮 Card Battle Arena — Videojuego de Cartas</h3>
+<p align="center">Videojuego desarrollado con JavaScript como proyecto de cierre de módulo. Incluye lógica de combate, gestión de cartas y funcionalidades interactivas.</p>
+<p align="center">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/Fetch_API-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
 
-</div>
-
----
-
-## 🛠️ Tecnologías y herramientas que he aprendido
-
-| Tecnología | Área de aprendizaje |
-|:---:|:---|
-| <img src="https://skillicons.dev/icons?i=python" width="28"/> **Python** | Lógica de programación, funciones, estructuras de datos, archivos y organización modular. |
-| <img src="https://skillicons.dev/icons?i=javascript" width="28"/> **JavaScript** | Variables, funciones, arreglos, objetos, DOM, eventos, promesas, Fetch API y programación asíncrona. |
-| <img src="https://skillicons.dev/icons?i=html" width="28"/> **HTML5** | Estructura de páginas web, etiquetas semánticas, formularios y tablas. |
-| <img src="https://skillicons.dev/icons?i=css" width="28"/> **CSS3** | Estilos, colores, márgenes, diseños y organización de elementos en páginas web. |
-| <img src="https://skillicons.dev/icons?i=mysql" width="28"/> **MySQL** | Bases de datos relacionales, creación de tablas, relaciones y consultas SQL. |
-| <img src="https://img.shields.io/badge/JSON-8B5CF6?style=flat-square&logo=json&logoColor=white" width="55"/> **JSON** | Organización, lectura y almacenamiento de información. |
-| <img src="https://skillicons.dev/icons?i=git" width="28"/> **Git** | Control de versiones, commits, ramas y merges. |
-| <img src="https://skillicons.dev/icons?i=github" width="28"/> **GitHub** | Repositorios, publicación de proyectos y trabajo colaborativo. |
-| <img src="https://skillicons.dev/icons?i=vscode" width="28"/> **Visual Studio Code** | Edición de código, terminal y organización de proyectos. |
+</td>
+</tr>
+</table>
 
 ---
+
 
 
 
