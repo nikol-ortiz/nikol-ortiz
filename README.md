@@ -1,57 +1,115 @@
 
-<h1 align="center">💜 ¡Hola! Soy Nikol Ortiz</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=23&pause=1000&color=C4B5FD&center=true&vCenter=true&width=650&lines=Software+Development+Student+%F0%9F%92%BB;Learning+Python+%26+JavaScript+%E2%9C%A8;Turning+ideas+into+code+%F0%9F%92%9C;Every+line+of+code+is+a+new+challenge+%F0%9F%9A%80;Building+my+future+step+by+step+%F0%9F%8C%B7" alt="Typing SVG"/>
-</p>
+# 💜 ¡Hola! Soy Nikol Ortiz
 
-<p align="center">
-  <i>Aprendiendo, creando y creciendo con cada línea de código.</i>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C4B5FD&center=true&vCenter=true&width=650&lines=Estudiante+de+Desarrollo+de+Software;Aprendiendo+Python+y+JavaScript;Creando+proyectos+y+nuevas+ideas;Construyendo+mi+camino+en+tecnolog%C3%ADa" alt="Texto animado"/>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/nikol-ortiz?label=Followers&style=for-the-badge&color=8B5CF6&logo=github" alt="Followers"/>
-  <img src="https://img.shields.io/badge/STATUS-Learning%20%26%20Growing-6D28D9?style=for-the-badge" alt="Status"/>
-  <img src="https://img.shields.io/badge/LOCATION-Colombia-8B5CF6?style=for-the-badge" alt="Location"/>
-</p>
+<p>Estudiante de Desarrollo de Software en <b>Campuslands</b> 💻</p>
+<p><i>Aprendiendo paso a paso, creciendo con cada reto.</i></p>
 
-<p align="center">
-  <a href="https://github.com/nikol-ortiz?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
-  </a>
-</p>
+<img src="https://img.shields.io/badge/ESTADO-Aprendiendo-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/UBICACIÓN-Colombia-C4B5FD?style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/nikol-ortiz?style=for-the-badge&color=8B5CF6&label=Seguidores"/>
+
+</div>
 
 ---
-
 
 ## 💜 Sobre mí
 
-¡Hola! Soy **Nikol Ortiz**, estudiante de Desarrollo de Software en **Campuslands**.
+¡Hola! Soy **Nikol Ortiz**, estudiante de Desarrollo de Software en Campuslands. Me interesa la programación, la tecnología y la creación de proyectos que me permitan poner en práctica lo que voy aprendiendo.
 
-Me gusta explorar el mundo de la programación, aprender nuevas tecnologías y transformar ideas en soluciones digitales. Estoy construyendo mi camino en el desarrollo de software mediante proyectos prácticos, nuevos retos y aprendizaje constante.
-
-- 💻 **Actualmente aprendiendo:** Python, JavaScript, HTML y CSS.
-- 🧩 **Me interesa:** La lógica de programación y el desarrollo de aplicaciones.
-- 🤝 **Mi forma de trabajar:** Responsabilidad, compromiso y trabajo en equipo.
-- 🌎 **Mi objetivo:** Seguir creciendo como desarrolladora y alcanzar mi primera oportunidad laboral en tecnología.
-- ✨ **Mi filosofía:** Cada proyecto es una oportunidad para aprender algo nuevo.
+- 💻 Actualmente estoy aprendiendo Python y JavaScript.
+- 🌐 Me interesa el desarrollo web y la creación de aplicaciones.
+- 🧩 Me gusta trabajar en la lógica de programación y resolver problemas.
+- 🤝 Me caracterizo por la responsabilidad, el compromiso y el trabajo en equipo.
+- 🌎 Mi objetivo es seguir aprendiendo y prepararme para mi primera oportunidad laboral en tecnología.
 
 ---
 
+## 📂 Proyectos destacados
 
+<div align="center">
 
-## 📊 GitHub Statistics
+### 🗓️ Habit Tracker System
+Aplicación de consola para registrar y gestionar hábitos diarios mediante Python y almacenamiento de datos.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nikol-ortiz&show_icons=true&include_all_commits=true&count_private=true&bg_color=211722&title_color=E9B7CD&icon_color=C78396&text_color=F5E8EF&border_color=693747&hide_border=false" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&bg_color=211722&title_color=E9B7CD&text_color=F5E8EF&border_color=693747" alt="Top Languages"/>
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JSON-8B5CF6?style=flat-square&logo=json&logoColor=white"/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nikol-ortiz&background=211722&ring=C78396&fire=E9B7CD&currStreakLabel=E9B7CD&sideLabels=F5E8EF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9AAB8&border=693747" width="80%" alt="GitHub Streak"/>
-</p>
+### 🛠️ Sistema Comunitario de Préstamo de Herramientas
+Proyecto para gestionar usuarios, herramientas y préstamos, utilizando organización modular y almacenamiento de información.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JSON-8B5CF6?style=flat-square&logo=json&logoColor=white"/>
+
+### 🎭 CultuVivo — Gestor de Eventos Culturales
+Sistema para gestionar eventos, reservas y aforos, desarrollado como proyecto de trabajo con metodología Scrum.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scrum-6D28D9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Git-GitHub-C4B5FD?style=flat-square&logo=github&logoColor=white"/>
+
+### 🍽️ Guía de Menús Gastronómicos
+Proyecto enfocado en el uso de Git y GitHub, manejo de ramas y organización de cambios mediante commits.
+
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+
+</div>
 
 ---
 
+## 🛠️ Tecnologías y herramientas que he aprendido
 
+| 💻 Tecnología o herramienta | 📚 ¿Qué he trabajado? |
+|:---|:---|
+| **Python** | Lógica de programación, funciones, estructuras de datos, manejo de archivos y organización modular. |
+| **JavaScript** | Variables, funciones, arreglos, objetos, DOM, eventos, promesas, Fetch API y programación asíncrona. |
+| **HTML5** | Estructura de páginas web, etiquetas semánticas, formularios y tablas. |
+| **CSS3** | Estilos, colores, márgenes, diseños y organización de elementos en páginas web. |
+| **MySQL** | Bases de datos relacionales, creación de tablas, relaciones y consultas SQL. |
+| **JSON** | Organización, lectura y almacenamiento de información. |
+| **Git** | Control de versiones, commits, ramas y merges. |
+| **GitHub** | Repositorios, publicación de proyectos y trabajo colaborativo. |
+| **Visual Studio Code** | Edición de código, terminal y organización de proyectos. |
 
+---
+
+## 📊 Mis estadísticas de GitHub
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikol-ortiz&theme=radical" alt="Estadísticas de GitHub"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nikol-ortiz&theme=radical" alt="Lenguajes con más commits"/>
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikol-ortiz&theme=radical" alt="Resumen de actividad de GitHub"/>
+
+</div>
+
+---
+
+## 🎯 Mis objetivos
+
+- [x] Conocer las bases de Python.
+- [x] Trabajar con HTML y CSS.
+- [x] Aprender fundamentos de JavaScript.
+- [x] Utilizar Git y GitHub en proyectos.
+- [ ] Seguir fortaleciendo mis conocimientos en bases de datos.
+- [ ] Aprender nuevas herramientas y tecnologías web.
+- [ ] Mejorar mi inglés técnico y conversacional.
+- [ ] Participar en proyectos colaborativos.
+- [ ] Conseguir mi primera oportunidad laboral en tecnología.
+
+---
+
+<div align="center">
+
+### 💜 Gracias por visitar mi perfil
+
+<i>Cada línea de código es una oportunidad para aprender y mejorar.</i>
+
+<img src="https://img.shields.io/badge/Made%20with-💜%20by%20Nikol-6D28D9?style=for-the-badge"/>
+
+</div>
