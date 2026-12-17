@@ -174,17 +174,6 @@
 </div>
 
 ---
-## 📊 Mi Language Stack
-
-<p align="center">
-  <i>Distribución de lenguajes según mis repositorios públicos.</i>
-</p>
-
-<div align="center">
-  <img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikol-ortiz&theme=tokyonight" alt="Mis lenguajes de programación"/>
-</div>
-
-
 
 
 ---
