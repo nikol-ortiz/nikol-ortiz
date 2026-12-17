@@ -174,9 +174,7 @@
 </div>
 
 ---
-<p align="center">
-  <img src="assets/language-stack.svg" width="100%" alt="Pila de lenguaje de nikol-ortiz" />
-</p>
+
 
 ## 🎯 Mis objetivos
 
