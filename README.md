@@ -57,23 +57,32 @@ Proyecto enfocado en el uso de Git y GitHub, manejo de ramas y organización de 
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 
+### 🎮 Card Battle Arena — Videojuego de Cartas
+Videojuego desarrollado como proyecto final de módulo, utilizando JavaScript. Incluye lógica de combate, gestión de cartas, eventos y desarrollo de funcionalidades interactivas.
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Fetch_API-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+
 </div>
 
 ---
 
 ## 🛠️ Tecnologías y herramientas que he aprendido
 
-| 💻 Tecnología o herramienta | 📚 ¿Qué he trabajado? |
-|:---|:---|
-| **Python** | Lógica de programación, funciones, estructuras de datos, manejo de archivos y organización modular. |
-| **JavaScript** | Variables, funciones, arreglos, objetos, DOM, eventos, promesas, Fetch API y programación asíncrona. |
-| **HTML5** | Estructura de páginas web, etiquetas semánticas, formularios y tablas. |
-| **CSS3** | Estilos, colores, márgenes, diseños y organización de elementos en páginas web. |
-| **MySQL** | Bases de datos relacionales, creación de tablas, relaciones y consultas SQL. |
-| **JSON** | Organización, lectura y almacenamiento de información. |
-| **Git** | Control de versiones, commits, ramas y merges. |
-| **GitHub** | Repositorios, publicación de proyectos y trabajo colaborativo. |
-| **Visual Studio Code** | Edición de código, terminal y organización de proyectos. |
+| Tecnología | Área de aprendizaje |
+|:---:|:---|
+| <img src="https://skillicons.dev/icons?i=python" width="28"/> **Python** | Lógica de programación, funciones, estructuras de datos, archivos y organización modular. |
+| <img src="https://skillicons.dev/icons?i=javascript" width="28"/> **JavaScript** | Variables, funciones, arreglos, objetos, DOM, eventos, promesas, Fetch API y programación asíncrona. |
+| <img src="https://skillicons.dev/icons?i=html" width="28"/> **HTML5** | Estructura de páginas web, etiquetas semánticas, formularios y tablas. |
+| <img src="https://skillicons.dev/icons?i=css" width="28"/> **CSS3** | Estilos, colores, márgenes, diseños y organización de elementos en páginas web. |
+| <img src="https://skillicons.dev/icons?i=mysql" width="28"/> **MySQL** | Bases de datos relacionales, creación de tablas, relaciones y consultas SQL. |
+| <img src="https://img.shields.io/badge/JSON-8B5CF6?style=flat-square&logo=json&logoColor=white" width="55"/> **JSON** | Organización, lectura y almacenamiento de información. |
+| <img src="https://skillicons.dev/icons?i=git" width="28"/> **Git** | Control de versiones, commits, ramas y merges. |
+| <img src="https://skillicons.dev/icons?i=github" width="28"/> **GitHub** | Repositorios, publicación de proyectos y trabajo colaborativo. |
+| <img src="https://skillicons.dev/icons?i=vscode" width="28"/> **Visual Studio Code** | Edición de código, terminal y organización de proyectos. |
 
 ---
 
@@ -81,10 +90,9 @@ Proyecto enfocado en el uso de Git y GitHub, manejo de ramas y organización de 
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikol-ortiz&theme=radical" alt="Estadísticas de GitHub"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nikol-ortiz&theme=radical" alt="Lenguajes con más commits"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=nikol-ortiz&show_icons=true&hide_border=true&bg_color=21152E&title_color=C4B5FD&icon_color=8B5CF6&text_color=F3E8FF&locale=es&custom_title=Mi+actividad+en+GitHub&cache_seconds=1800" alt="Mi actividad en GitHub"/>
 
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikol-ortiz&theme=radical" alt="Resumen de actividad de GitHub"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&hide_border=true&bg_color=21152E&title_color=C4B5FD&text_color=F3E8FF&locale=es&custom_title=Lenguajes+m%C3%A1s+utilizados&cache_seconds=1800" alt="Lenguajes más utilizados"/>
 
 </div>
 
@@ -113,3 +121,4 @@ Proyecto enfocado en el uso de Git y GitHub, manejo de ramas y organización de 
 <img src="https://img.shields.io/badge/Made%20with-💜%20by%20Nikol-6D28D9?style=for-the-badge"/>
 
 </div>
+
