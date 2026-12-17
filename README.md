@@ -87,28 +87,25 @@ Videojuego desarrollado como proyecto final de módulo, utilizando JavaScript. I
 ---
 
 
+
 ## 📊 Mi actividad en GitHub
 
 <div align="center">
 
 ### 💜 Mi perfil en números
 
-<img width="75%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikol-ortiz&theme=tokyonight" alt="Resumen de estadísticas"/>
+<img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikol-ortiz&theme=tokyonight" alt="Estadísticas de GitHub"/>
 
-### 💻 Lenguajes que utilizo
+<img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&hide_border=true&bg_color=21152E&title_color=C4B5FD&text_color=F3E8FF&langs_count=6&cache_seconds=1800" alt="Lenguajes más utilizados"/>
 
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=donut&hide_border=true&bg_color=21152E&title_color=C4B5FD&text_color=F3E8FF&cache_seconds=1800" alt="Lenguajes más utilizados"/>
+### 📈 Mi actividad en GitHub
 
-### 📈 Historial de actividad
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikol-ortiz&theme=tokyonight" alt="Historial de actividad"/>
+<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikol-ortiz&theme=tokyonight" alt="Resumen de actividad"/>
 
 </div>
 
 ---
 
-
----
 
 
 ---
