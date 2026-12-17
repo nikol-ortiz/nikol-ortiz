@@ -174,7 +174,9 @@
 </div>
 
 ---
+## Language Stack
 
+![Language Stack](./assets/language-stack.svg)
 
 ---
 
