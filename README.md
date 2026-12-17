@@ -132,11 +132,8 @@
 - [ ] Conseguir mi primera oportunidad laboral en tecnología.
 
 ---
-
-<div align="center">
 ## 📬 Contacto
 
-<div align="center">
 
 ¿Tienes una idea, proyecto o quieres conectar conmigo? ¡Hablemos!
 
