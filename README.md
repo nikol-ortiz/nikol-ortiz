@@ -174,11 +174,11 @@
 </div>
 
 ---
-## Language Stack
+## 💜 Language Stack
 
-![Language Stack](./assets/language-stack.svg)
-
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nikol-ortiz/nikol-ortiz/main/assets/language-stack.svg" width="600" alt="Language Stack" />
+</p>
 
 ## 🎯 Mis objetivos
 
