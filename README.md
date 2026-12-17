@@ -177,21 +177,49 @@
 
 
 
----
 
 ## 📊 Mi Language Stack
 
 <p align="center">
-  <i>Lenguajes detectados en mis repositorios públicos.</i>
+  <i>Lenguajes y tecnologías que he trabajado.</i>
 </p>
 
 <div align="center">
 
-<img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikol-ortiz&theme=tokyonight" alt="Distribución de lenguajes de mis repositorios"/>
+<table>
+<tr>
+<th>Lenguaje</th>
+<th>Porcentaje</th>
+<th>Distribución</th>
+</tr>
+<tr>
+<td>🐍 <b>Python</b></td>
+<td>Por calcular</td>
+<td>🟪🟪🟪🟪</td>
+</tr>
+<tr>
+<td>🟨 <b>JavaScript</b></td>
+<td>Por calcular</td>
+<td>🟪🟪🟪🟪</td>
+</tr>
+<tr>
+<td>🌐 <b>HTML</b></td>
+<td>Por calcular</td>
+<td>🟪🟪🟪🟪</td>
+</tr>
+<tr>
+<td>🎨 <b>CSS</b></td>
+<td>Por calcular</td>
+<td>🟪🟪🟪</td>
+</tr>
+<tr>
+<td>🐬 <b>MySQL</b></td>
+<td>Por calcular</td>
+<td>🟪🟪</td>
+</tr>
+</table>
 
 </div>
-
-<sub>Datos obtenidos de los repositorios públicos de GitHub.</sub>
 
 ---
 
