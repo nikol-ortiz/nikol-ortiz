@@ -115,55 +115,66 @@
 
 ---
 
-## 📊 Mis lenguajes de programación
+
+## 📊 Tecnologías que he trabajado
 
 <p align="center">
-  <i>Distribución de lenguajes según el código de mis repositorios públicos.</i>
+  <i>Herramientas y lenguajes que forman parte de mi aprendizaje en Desarrollo de Software.</i>
 </p>
 
 <div align="center">
 
 <table>
 <tr>
-<th>Lenguaje</th>
-<th>Porcentaje</th>
-<th>Distribución</th>
+<th>Tecnología</th>
+<th>Área</th>
+<th>Conocimientos</th>
 </tr>
 <tr>
-<td><img src="https://skillicons.dev/icons?i=html" width="20"/> <b>HTML</b></td>
-<td>29.9%</td>
-<td>🟪🟪🟪🟪🟪🟪</td>
+<td><img src="https://skillicons.dev/icons?i=python" width="22"/> <b>Python</b></td>
+<td>Programación</td>
+<td>Lógica, funciones, estructuras de datos y archivos JSON.</td>
 </tr>
 <tr>
-<td><img src="https://skillicons.dev/icons?i=javascript" width="20"/> <b>JavaScript</b></td>
-<td>26.2%</td>
-<td>🟪🟪🟪🟪🟪</td>
+<td><img src="https://skillicons.dev/icons?i=javascript" width="22"/> <b>JavaScript</b></td>
+<td>Programación web</td>
+<td>Funciones, objetos, DOM, eventos, Fetch API y async/await.</td>
 </tr>
 <tr>
-<td><img src="https://skillicons.dev/icons?i=java" width="20"/> <b>Java</b></td>
-<td>20.8%</td>
-<td>🟪🟪🟪🟪</td>
+<td><img src="https://skillicons.dev/icons?i=html" width="22"/> <b>HTML5</b></td>
+<td>Desarrollo web</td>
+<td>Estructura de páginas, formularios y etiquetas semánticas.</td>
 </tr>
 <tr>
-<td><img src="https://skillicons.dev/icons?i=python" width="20"/> <b>Python</b></td>
-<td>13.4%</td>
-<td>🟪🟪🟪</td>
+<td><img src="https://skillicons.dev/icons?i=css" width="22"/> <b>CSS3</b></td>
+<td>Diseño web</td>
+<td>Estilos, diseños y organización de elementos.</td>
 </tr>
 <tr>
-<td><img src="https://skillicons.dev/icons?i=css" width="20"/> <b>CSS</b></td>
-<td>5.5%</td>
-<td>🟪</td>
+<td><img src="https://skillicons.dev/icons?i=mysql" width="22"/> <b>MySQL</b></td>
+<td>Bases de datos</td>
+<td>Tablas, relaciones y consultas SQL.</td>
 </tr>
 <tr>
-<td><img src="https://skillicons.dev/icons?i=typescript" width="20"/> <b>TypeScript</b></td>
-<td>3.8%</td>
-<td>🟪</td>
+<td><img src="https://skillicons.dev/icons?i=git" width="22"/> <b>Git</b></td>
+<td>Control de versiones</td>
+<td>Commits, ramas y merges.</td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=github" width="22"/> <b>GitHub</b></td>
+<td>Colaboración</td>
+<td>Repositorios y gestión de proyectos.</td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=vscode" width="22"/> <b>VS Code</b></td>
+<td>Herramienta</td>
+<td>Edición de código y organización de proyectos.</td>
 </tr>
 </table>
 
-<sub>13 repositorios públicos analizados · Resultados del 2 de diciembre de 2026</sub>
-
 </div>
+
+---
 
 ---
 
