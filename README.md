@@ -88,13 +88,29 @@ Videojuego desarrollado como proyecto final de módulo, utilizando JavaScript. I
 
 ## 📊 Mis estadísticas de GitHub
 
+
+## 📊 Mis estadísticas de GitHub
+
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=nikol-ortiz&show_icons=true&hide_border=true&bg_color=21152E&title_color=C4B5FD&icon_color=8B5CF6&text_color=F3E8FF&locale=es&custom_title=Mi+actividad+en+GitHub&cache_seconds=1800" alt="Mi actividad en GitHub"/>
+### 💜 Mi actividad en GitHub
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&hide_border=true&bg_color=21152E&title_color=C4B5FD&text_color=F3E8FF&locale=es&custom_title=Lenguajes+m%C3%A1s+utilizados&cache_seconds=1800" alt="Lenguajes más utilizados"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nikol-ortiz&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=21152E&title_color=C4B5FD&icon_color=8B5CF6&text_color=F3E8FF&border_radius=15&cache_seconds=1800" alt="Estadísticas de GitHub"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&hide_border=true&bg_color=21152E&title_color=C4B5FD&text_color=F3E8FF&border_radius=15&cache_seconds=1800" alt="Lenguajes más utilizados"/>
+
+### 🔥 Mi constancia programando
+
+<img width="85%" src="https://streak-stats.demolab.com?user=nikol-ortiz&theme=dark&hide_border=true&background=21152E&ring=8B5CF6&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=F3E8FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C4B5FD&border_radius=15&locale=es" alt="Racha de contribuciones"/>
+
+### 📈 Resumen de mi actividad
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikol-ortiz&theme=github_dark" alt="Resumen del perfil de GitHub"/>
 
 </div>
+
+---
+
 
 ---
 
