@@ -115,6 +115,59 @@
 
 ---
 
+## 📊 Mis lenguajes de programación
+
+<p align="center">
+  <i>Distribución de lenguajes según el código de mis repositorios públicos.</i>
+</p>
+
+<div align="center">
+
+<table>
+<tr>
+<th>Lenguaje</th>
+<th>Porcentaje</th>
+<th>Distribución</th>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=html" width="20"/> <b>HTML</b></td>
+<td>29.9%</td>
+<td>🟪🟪🟪🟪🟪🟪</td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=javascript" width="20"/> <b>JavaScript</b></td>
+<td>26.2%</td>
+<td>🟪🟪🟪🟪🟪</td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=java" width="20"/> <b>Java</b></td>
+<td>20.8%</td>
+<td>🟪🟪🟪🟪</td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=python" width="20"/> <b>Python</b></td>
+<td>13.4%</td>
+<td>🟪🟪🟪</td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=css" width="20"/> <b>CSS</b></td>
+<td>5.5%</td>
+<td>🟪</td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=typescript" width="20"/> <b>TypeScript</b></td>
+<td>3.8%</td>
+<td>🟪</td>
+</tr>
+</table>
+
+<sub>13 repositorios públicos analizados · Resultados del 2 de diciembre de 2026</sub>
+
+</div>
+
+---
+
+
 
 
 ---
