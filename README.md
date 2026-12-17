@@ -94,28 +94,6 @@
 
 ---
 
-
-
-
-## 📊 Mi actividad en GitHub
-
-<div align="center">
-
-### 💜 Mi perfil en números
-
-<img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikol-ortiz&theme=tokyonight" alt="Estadísticas de GitHub"/>
-
-<img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&hide_border=true&bg_color=21152E&title_color=C4B5FD&text_color=F3E8FF&langs_count=6&cache_seconds=1800" alt="Lenguajes más utilizados"/>
-
-### 📈 Mi actividad en GitHub
-
-<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikol-ortiz&theme=tokyonight" alt="Resumen de actividad"/>
-
-</div>
-
----
-
-
 ## 📊 Tecnologías que he trabajado
 
 <p align="center">
@@ -176,7 +154,47 @@
 
 ---
 
+
+
+
+## 📊 Mi actividad en GitHub
+
+<div align="center">
+
+### 💜 Mi perfil en números
+
+<img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nikol-ortiz&theme=tokyonight" alt="Estadísticas de GitHub"/>
+
+<img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&hide_border=true&bg_color=21152E&title_color=C4B5FD&text_color=F3E8FF&langs_count=6&cache_seconds=1800" alt="Lenguajes más utilizados"/>
+
+### 📈 Mi actividad en GitHub
+
+<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nikol-ortiz&theme=tokyonight" alt="Resumen de actividad"/>
+
+</div>
+
 ---
+
+
+
+---
+
+## 📊 Mi Language Stack
+
+<p align="center">
+  <i>Lenguajes detectados en mis repositorios públicos.</i>
+</p>
+
+<div align="center">
+
+<img width="85%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nikol-ortiz&theme=tokyonight" alt="Distribución de lenguajes de mis repositorios"/>
+
+</div>
+
+<sub>Datos obtenidos de los repositorios públicos de GitHub.</sub>
+
+---
+
 
 
 
