@@ -1,6 +1,6 @@
 
 
-<h1 align="center">✨ ¡Hola! Soy Nikol Ortiz 👋 👩🏻‍💻</h1>
+<h1 align="center">✨ ¡Hola! Soy Nikol Ortiz  👩🏻‍💻</h1>
 <h3 align="center">🚀 Aprendiz de Desarrollo de Software | Campuslands</h3>
 
 <p align="center">
@@ -90,8 +90,7 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=nikol-ortiz&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikol-ortiz&layout=compact&theme=synthwave&hide=html,css"/>
+  <img src="assets/cards/metrics.svg" width="100%" alt="Estadísticas de GitHub de nikol-ortiz" />
 </p>
 
 ---
