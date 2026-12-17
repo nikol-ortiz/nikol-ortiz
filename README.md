@@ -142,8 +142,7 @@
 </a>
 
 
-
-</div>
+<div align="center">
 
 ### 💜 Gracias por visitar mi perfil
 
