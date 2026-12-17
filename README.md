@@ -134,6 +134,19 @@
 ---
 
 <div align="center">
+## 📬 Contacto
+
+<div align="center">
+
+¿Tienes una idea, proyecto o quieres conectar conmigo? ¡Hablemos!
+
+<a href="mailto:sarithortih26@gmail.com">
+<img src="https://img.shields.io/badge/Correo%20electr%C3%B3nico-Contactarme-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Contactarme por correo"/>
+</a>
+
+
+
+</div>
 
 ### 💜 Gracias por visitar mi perfil
 
